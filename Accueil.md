@@ -10,5 +10,7 @@ Ce n'est qu'un projet personnel pour le moment.
 ## Projets connexes
 
 * Optimo
-  * optimo-plank
   * vim-optimo
+* OLKB Plank (project by someone else that I like)
+  * optimo-plank
+  * [sgdjs/qmk_firmware](https://github.com/sgdjs/qmk_firmware)
